@@ -5,6 +5,10 @@ the result to your handheld over **wireless adb**, then talks to Peanut's **ADB 
 
 GTK 4 + libadwaita, Python, standard library only. Packaged as a Flatpak.
 
+<img width="1061" height="749" alt="image" src="https://github.com/user-attachments/assets/d614698c-f0c1-474b-b362-4e7006c4ce5a" />
+<img width="1061" height="749" alt="image" src="https://github.com/user-attachments/assets/b1c2d5f7-14b1-45e8-8469-1cdcfcb47ae9" />
+
+
 ## AI Disclosure
 This program was 100% coded by Claude, and may have issues
 
