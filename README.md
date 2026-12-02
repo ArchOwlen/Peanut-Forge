@@ -5,6 +5,12 @@ the result to your handheld over **wireless adb**, then talks to Peanut's **ADB 
 
 GTK 4 + libadwaita, Python, standard library only. Packaged as a Flatpak.
 
+## AI Disclosure
+This program was 100% coded by Claude, and may have issues
+
+Peanuts Native is primarily an AI-Assisted project, and provides great "drag and drop AI instructions" on their repo
+I decided to give it a try, and it came out great enough I'd like to share it publicly 
+
 ## Flow
 1. **Setup**: import the Peanuts source zip, pick your own `prod.keys` (copied to a private 0600 file, never logged),
    and install the toolchain (Python 3.14 env, cmake/gcc/zlib, .NET SDK 10.0.114, adb). All of it goes in the app's own data folder.
