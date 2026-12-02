@@ -4,5 +4,5 @@ jobs:
   unit:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python3 -W ignore -m unittest tests.test_backend tests.test_batch
