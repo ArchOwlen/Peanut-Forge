@@ -1,0 +1,28 @@
+app-id: io.github.peanutforge.PeanutForge
+runtime: org.gnome.Platform
+runtime-version: '48'
+sdk: org.gnome.Sdk
+command: peanut-forge
+finish-args:
+  - --share=network            # downloads the toolchain, wireless adb
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --filesystem=home          # game dumps and work folders (builds need tens of GB; pick any folder)
+  - --filesystem=/run/media    # external drives
+  - --filesystem=/mnt
+  # USB adb (optional): flatpak override --user --device=all io.github.peanutforge.PeanutForge
+modules:
+  - name: peanut-forge
+    buildsystem: simple
+    build-commands:
+      - install -d /app/share/peanut-forge
+      - cp -r peanut_forge /app/share/peanut-forge/
+      - install -Dm755 packaging/flatpak/peanut-forge.sh /app/bin/peanut-forge
+      - install -Dm644 data/io.github.peanutforge.PeanutForge.desktop /app/share/applications/io.github.peanutforge.PeanutForge.desktop
+      - install -Dm644 data/io.github.peanutforge.PeanutForge.metainfo.xml /app/share/metainfo/io.github.peanutforge.PeanutForge.metainfo.xml
+      - install -Dm644 data/io.github.peanutforge.PeanutForge.svg /app/share/icons/hicolor/scalable/apps/io.github.peanutforge.PeanutForge.svg
+    sources:
+      - type: dir
+        path: ../..

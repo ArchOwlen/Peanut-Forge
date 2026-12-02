@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+build-dir/
+.flatpak-builder/
+repo/
+*.flatpak
+# never commit these
+prod.keys
+*.keys
+*.nsp
+*.nsz
+*.xci
+*.xcz
+*.nup
+peanuts-native-*.zip
+peanuts-native-*/

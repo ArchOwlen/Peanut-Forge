@@ -1,0 +1,23 @@
+name: flatpak
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-48
+      options: --privileged
+    steps:
+      - uses: actions/checkout@v4
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          bundle: peanut-forge.flatpak
+          manifest-path: packaging/flatpak/io.github.peanutforge.PeanutForge.yml
+          cache-key: flatpak-builder-${{ github.sha }}
+      # tagged builds also attach the bundle to the release
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: peanut-forge.flatpak

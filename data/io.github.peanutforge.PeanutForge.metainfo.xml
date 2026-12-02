@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.peanutforge.PeanutForge</id>
+  <name>Peanut Forge</name>
+  <summary>Build Peanuts Native games on Linux and push them over wireless adb</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>Peanut Forge is a graphical front end for the Peanuts Native PC builder. Import the Peanuts source zip, add your own game files and prod.keys, build, and send the result to your device over wireless debugging.</p>
+    <p>It never ships keys or game data. Your keys stay in a private folder in the app's data directory.</p>
+  </description>
+  <developer id="io.github.peanutforge"><name>Peanut Forge contributors</name></developer>
+  <launchable type="desktop-id">io.github.peanutforge.PeanutForge.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="0.2.2" date="2026-12-02"/></releases>
+  <categories><category>Development</category></categories>
+</component>

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Peanut Forge
+Comment=Build Peanuts Native games and push them to your handheld
+Exec=peanut-forge
+Icon=io.github.peanutforge.PeanutForge
+Terminal=false
+Categories=Development;
+Keywords=switch;peanuts;android;adb;build;
+StartupNotify=true
